@@ -23,10 +23,14 @@
 💻 Exploring different programming languages and problem-solving techniques.
 ✍ Interested in open-source contributions and real-world projects.
 🚀 Excited to apply my knowledge and build new things step by step.
+🌐 Check out my interactive 3D portfolio: <a href="https://tarun-jangir.pages.dev/" target="_blank"><b>tarun-jangir.pages.dev</b></a>
 📜 Looking to connect and collaborate with other learners!
 
 <!--Profile Count Badge-->
 <p align="left">
+<a href="https://tarun-jangir.pages.dev/" target="_blank">
+  <img src="https://img.shields.io/badge/Live_Portfolio-tarun--jangir.pages.dev-FF4D00?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Portfolio" />
+</a>
 <img src="https://komarev.com/ghpvc/?username=tarun-me&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="Profile Views" />
 </p>
 
